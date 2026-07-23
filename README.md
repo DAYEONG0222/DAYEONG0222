@@ -1,8 +1,8 @@
 <h1 align="center">김다영 · Kim Dayeong</h1>
 
 <p align="center">
-  <b>데이터와 모델로 문제를 푸는 개발자</b> — AI/ML · Backend<br/>
-  수집 · 처리 · 학습 · 배포까지, 데이터가 흐르는 파이프라인을 끝까지 완성합니다.
+  <b>AI/ML · Backend</b><br/>
+  Computer Vision · NLP · Optimization · Data Pipeline
 </p>
 
 <p align="center">
