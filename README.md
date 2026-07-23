@@ -1,8 +1,8 @@
-<h1 align="center">김다영 · Kim Dayeong</h1>
+<h1 align="center">김다영 · Kim Da Yeong</h1>
 
 <p align="center">
   <b>AI/ML · Backend</b><br/>
-  Computer Vision · NLP · Optimization · Data Pipeline
+  Data Collection · Preprocessing · Model Training · Deployment
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
 | --- | --- | --- | --- |
 | 2025.03 – 06 | **NewsPeed** · 실시간 뉴스 기반 다국어 학습 앱<br/><sub>캡스톤디자인 1</sub> | Kotlin, Flask, NLP (spaCy·fugashi) | 읽기 → 퀴즈 → 복습 학습 루프 구현 |
 | 2025.06 – 07 | **AI 기반 배송 라우팅 및 적재 순서 최적화**<br/><sub>2025 CJ대한통운 미래기술챌린지</sub> | Google OR-Tools, VRP, 3D Packing | 최종평가 라우팅 부문 **11위** |
-| 2025.09 – 2026.03 | **AutoTabStudio** · 오디오·비전 기반 베이스 TAB 악보 자동 생성<br/><sub>캡스톤디자인 2</sub> | librosa, Demucs, YOLO, MediaPipe | 악보 생성 정확도 **59% → 85%** |
+| 2025.09 – 2026.03 | **AutoTabStudio** · 오디오·비전 기반 베이스 TAB 악보 자동 생성<br/><sub>캡스톤디자인 2</sub> | YOLO, MediaPipe, librosa, Demucs | 악보 생성 정확도 **59% → 85%** |
 | 2026.06 – 07 | **CCTV 영상 기반 화물 객체 분석**<br/><sub>2026 CJ대한통운 미래기술챌린지 · 과제1</sub> | YOLO11-pose, ONNX Runtime, Ridge | 중간평가 **7위** → 최종평가 **9위** |
 | 2026.06 – 07 | **랜덤 팔레타이징 알고리즘**<br/><sub>2026 CJ대한통운 미래기술챌린지 · 과제2</sub> | Python, Isaac Sim (물리 검증) | 최종 **24위** · 적재 성공률 **100%** |
 
