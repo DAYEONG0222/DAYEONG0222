@@ -11,7 +11,7 @@
 
 ---
 
-### 👋 About
+### About
 
 데이터가 들어와서 결과가 나가는 길을 끝까지 완성하는 일을 해 왔습니다. 뉴스 텍스트 분석, 오디오·영상 기반 악보 생성, 물류 경로·적재 최적화까지 도메인은 매번 달랐지만, 기준을 세우고 결과를 숫자로 확인하는 방식은 같았습니다.
 
@@ -19,7 +19,7 @@
 
 지금은 **백엔드 개발**과 **데이터·최적화** 분야를 중심으로 준비하고 있습니다. 다음 프로젝트로 Java·Spring Boot 기반 물류 주문·배차 백엔드를 혼자 만들 계획입니다.
 
-### 🛠 Tech Stack
+### Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
@@ -31,7 +31,7 @@
 ![OR-Tools](https://img.shields.io/badge/Google_OR--Tools-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 🚀 Projects
+### Projects
 
 | 시기 | 프로젝트 | 담당 | 핵심 기술 | 성과 |
 | --- | --- | --- | --- | --- |
@@ -43,17 +43,17 @@
 
 > NewsPeed 저장소는 공개되어 있으며, 나머지 프로젝트는 코드를 정리한 뒤 순차적으로 공개할 예정입니다.
 
-### 📚 Education
+### Education
 
 - **명지대학교** 정보통신공학전공 (2022.03 – 2026.08 졸업) — 차세대 통신·IoT 마이크로디그리
 
-### 📜 Certifications
+### Certifications
 
 - ADsP 데이터분석 준전문가 (2024.11)
 - SQLD SQL 개발자 (2025.09)
 - OPIc 영어 IM2 (2026.03)
 
-### 📫 Contact
+### Contact
 
-- 📧 **02dayeong22@gmail.com**
-- 💻 GitHub: [@DAYEONG0222](https://github.com/DAYEONG0222)
+- Email: 02dayeong22@gmail.com
+- GitHub: [@DAYEONG0222](https://github.com/DAYEONG0222)
